@@ -1,0 +1,33 @@
+# 正斜杠/或者\\反斜杠
+path: E:/py_projects/safe2/datasets
+train: images/train
+val: images/val
+test: images/test
+
+#nc: 6
+#names: ['Falling', 'Kneeling', 'Sitting', 'Sleeping', 'Standing', 'Unknown']
+# class names
+#names:
+#  0: Falling
+#  1: Kneeling
+#  2: Sitting
+#  3: Sleeping
+#  4: Standing
+#  5: Unknown
+# 类别数量和名称
+nc: 10
+names:
+  - Hardhat
+  - Mask
+  - NO-Hardhat
+  - NO-Mask
+  - NO-Safety Vest
+  - Person
+  - Safety Cone
+  - Safety Vest
+  - machinery
+  - vehicle
+
+#{names: [Hardhat, Mask, NO-Hardhat, NO-Mask, NO-Safety Vest, Person, Safety Cone,
+#    Safety Vest, machinery, vehicle], nc: 10, test: /kaggle/input/construction-site-safety-image-dataset-roboflow/test,
+#  train: /kaggle/input/construction-site-safety-image-dataset-roboflow/train, val: /kaggle/input/construction-site-safety-image-dataset-roboflow/valid}
